@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "318741703040",
+    "project_id": "qkart-6abcc",
+    "storage_bucket": "qkart-6abcc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:318741703040:android:74a8e7926c1482d294f965",
+        "android_client_info": {
+          "package_name": "com.example.qkart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTrCQNfDm9tKt4tAGi0u1eiEn3KYNCdKc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
